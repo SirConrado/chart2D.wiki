@@ -1,6 +1,6 @@
 ## How prepare csv file?
 
-In first column you must write column label, in second write value.
+In first column you must write column label, in second write value. Don't write chart title on first row.
 
 ## How much I can write row?
 
