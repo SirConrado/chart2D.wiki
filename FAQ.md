@@ -1,4 +1,4 @@
-## w prepare csv file?
+## How prepare csv file?
 
 In first column you must write column label, in second write value.
 
